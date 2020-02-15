@@ -10,3 +10,11 @@ To use the BombSquad bot in your discord servers you first need to invite the bo
 
 ## Join confirmation message
 After you successfully authorize the BombSquad bot to your server you will see a message by the bot in one of the text channels of your discord server in which the bot has access to send message. Now you can customize the prefix of the bot using the `bs!prefix` command.
+
+## Set custom prefix
+![Changing prefix](https://github.com/I-Am-The-Great/BombSquad-Bot/blob/master/.github/WIKI/IMAGES/change-prefix.png)
+
+## Forgot prefix
+If you by chance forget the prefix set for the server you can get the prefix by sending a message mentioning the bot and containing "prefix" as shown in the picture:
+
+![Getting Prefix](https://github.com/I-Am-The-Great/BombSquad-Bot/blob/master/.github/WIKI/IMAGES/get-prefix.png)
