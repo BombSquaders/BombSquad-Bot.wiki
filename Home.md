@@ -1,0 +1,12 @@
+# Welcome to the BombSquad-Bot wiki!
+### You will find the instructions of using the BombSquad Bot in your discord servers in the wiki of this repository.
+
+![BombSquad Bot cropped image](https://static.bombsquadbot.tk/images/cropped-bsBot.jpg)
+
+### _For source code related documentation please look into the repository's README files._
+
+## Invite BombSquad bot
+To use the BombSquad bot in your discord servers you first need to invite the bot to your servers with correct permissions. Use this [bot invite link](https://discordapp.com/oauth2/authorize?client_id=612206665642803201&scope=bot&permissions=36981824) to invite the bot to your server, and do not alter this link or you might end up in unwanted state.
+
+## Join confirmation message
+After you successfully authorize the BombSquad bot to your server you will see a message by the bot in one of the text channels of your discord server in which the bot has access to send message. Now you can customize the prefix of the bot using the `bs!prefix` command.
