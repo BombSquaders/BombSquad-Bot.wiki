@@ -16,3 +16,10 @@ To get help for using a specific command you can use the help command and add th
 ![Using help command specifically](https://github.com/I-Am-The-Great/BombSquad-Bot/blob/master/.github/WIKI/IMAGES/help-with-command.png)
 
 As you can see in the picture, using help command like this shows you the signature of the command and a short doc of the command you are finding help for.
+
+# BombSquad bot support
+For getting support for our BombSquad bot, you have two ways which are given below:-
+  - You mail us at [support@bombsquadbot.tk](mailto:support@bombsquadbot.tk) with any attachment needed and we will reply as soon as possible.
+  - You join our [discord support server](https://discord.gg/BCZvf3W) and then ask your question in the 'support' channel, or if you have a media file that you need to send along with it go to 'media support'.
+
+![Support channels image](https://github.com/I-Am-The-Great/BombSquad-Bot/blob/master/.github/WIKI/IMAGES/support-channels.png)
