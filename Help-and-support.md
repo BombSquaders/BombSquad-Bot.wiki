@@ -1,7 +1,4 @@
 # BombSquad bot help
-To get to know how to use the help command send a message in the server mentioning the BombSquad bot and containing "help" like shown in the figure:
-
-![Getting help command](https://github.com/I-Am-The-Great/BombSquad-Bot/blob/master/.github/WIKI/IMAGES/get-help.png)
 
 ## Using help command
 To get help of using the BombSquad Bot you just need to use the bot's help command and use the reactions below the message to navigate through different pages of the help command, as shown in the figure:
