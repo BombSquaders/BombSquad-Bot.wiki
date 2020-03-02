@@ -1,7 +1,14 @@
 # Welcome to the BombSquad-Bot wiki!
 ### A new discord bot which has many new and unique features including some fun commands. This bot is made mainly for enhancing the experience of any BombSquad game player and/or server owners by having some special BombSquad game commands for them.
 
+[![Discord Bots](https://top.gg/api/widget/owner/612206665642803201.svg)](https://top.gg/bot/612206665642803201)
+[![Discord Bots](https://top.gg/api/widget/status/612206665642803201.svg)](https://top.gg/bot/612206665642803201)
+
 ![BombSquad Bot cropped image](https://static.bombsquadbot.tk/images/cropped-bsBot.jpg)
+
+[![Discord Bots](https://top.gg/api/widget/servers/612206665642803201.svg?noavatar=true)](https://top.gg/bot/612206665642803201)
+[![Discord Bots](https://top.gg/api/widget/upvotes/612206665642803201.svg?noavatar=true)](https://top.gg/bot/612206665642803201)
+[![Discord Bots](https://top.gg/api/widget/lib/612206665642803201.svg?noavatar=true)](https://top.gg/bot/612206665642803201)
 
 ### _For source code related documentation please look into the repository's README files._
 
